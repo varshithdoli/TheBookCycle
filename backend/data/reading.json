@@ -1,0 +1,24 @@
+[
+  {
+    "id": "f24d1223-44c1-45b1-850f-0f3c0c7eb2aa",
+    "userId": "d99bbb2c-c1c6-488f-8bae-92dbfb5be392",
+    "bookId": "5002b708-3da6-4a65-ae1f-0c0cd047a55b",
+    "currentPage": 1,
+    "totalPages": 1,
+    "bookmarks": [],
+    "lastReadAt": "2026-03-09T18:12:27.347Z",
+    "createdAt": "2026-03-09T18:12:26.338Z",
+    "updatedAt": "2026-03-09T18:12:27.347Z"
+  },
+  {
+    "id": "05d58d50-ac9d-4e81-a832-36601d962aca",
+    "userId": "88200c12-82c3-49ad-906f-01a795f23b7e",
+    "bookId": "a41eeac3-95d4-430d-979e-6d12256116cd",
+    "currentPage": 1,
+    "totalPages": 1,
+    "bookmarks": [],
+    "lastReadAt": "2026-03-10T04:58:26.979Z",
+    "createdAt": "2026-03-09T18:53:41.431Z",
+    "updatedAt": "2026-03-10T04:58:26.979Z"
+  }
+]

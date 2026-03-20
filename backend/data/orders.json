@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cd953689-37fe-422d-861b-b385c49bd98f",
+    "buyerId": "ad32880a-d7da-4769-8270-29d56a807c7f",
+    "items": [
+      {
+        "bookId": "17a9703a-de5d-4f26-81c7-302cf3d2fee5",
+        "sellerId": "f3a4e136-1ac4-43ac-9935-ba2f6bf74abf",
+        "title": "The Design of Everyday Things",
+        "price": 350,
+        "quantity": 1,
+        "format": "physical"
+      }
+    ],
+    "subtotal": 350,
+    "deliveryFee": 40,
+    "totalAmount": 390,
+    "shippingAddress": {
+      "name": "Test Buyer",
+      "phone": "1234567890",
+      "street": "123 Test St",
+      "city": "Testville",
+      "pinCode": "123456"
+    },
+    "paymentMethod": "card",
+    "paymentStatus": "completed",
+    "orderStatus": "processing",
+    "transactionId": "txn_d39db282fd1946a0",
+    "createdAt": "2026-03-09T09:23:09.521Z",
+    "updatedAt": "2026-03-09T09:23:11.040Z"
+  }
+]

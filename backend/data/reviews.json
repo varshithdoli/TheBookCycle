@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1b81d9ed-c7a7-443d-83ba-c4764a9bea9b",
+    "buyerId": "c92a7773-99f5-4169-8ab3-f986fad5840b",
+    "targetId": "bbe0ef8c-b28b-4f23-9e00-82baf69c8c86",
+    "targetType": "book",
+    "rating": 5,
+    "reviewText": "Incredible read! Highly recommended.",
+    "createdAt": "2026-03-09T09:32:15.130Z",
+    "updatedAt": "2026-03-09T09:32:15.130Z"
+  }
+]
